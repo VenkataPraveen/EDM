@@ -1,0 +1,26 @@
+# Build folders
+build/
+cmake-build-*/
+out/
+
+# CMake generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Binaries / objects
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Debug / logs
+*.log
+core
+
+# VS Code
+.vscode/
